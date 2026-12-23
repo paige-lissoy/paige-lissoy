@@ -1,0 +1,44 @@
+/* Shared layout for both resumes: photo header band + two-column body */
+.page{display:flex;flex-direction:column}
+.hero{display:grid;grid-template-columns:2.75in 1fr;flex:none;height:3.3in;grid-template-rows:100%;overflow:hidden;background:var(--cocoa);color:var(--cream);position:relative}
+.hero .shot{position:relative;overflow:hidden}
+.hero .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.hero .shot::after{content:"";position:absolute;inset:0;box-shadow:inset -40px 0 40px -30px var(--cocoa)}
+.hero .id{padding:.32in .45in .24in .42in;display:flex;flex-direction:column}
+.hero .kicker{color:var(--gold);letter-spacing:.3em;font-size:7.6pt;text-transform:uppercase;font-weight:400}
+.hero h1{font-size:48pt;line-height:.86;margin:9px 0 0;color:var(--cream);font-weight:500}
+.hero h1 i{color:var(--rose);font-weight:400}
+.hero .tag{font-family:'Cormorant Garamond';font-style:italic;font-size:13pt;color:#e7d3cb;margin-top:8px}
+.hero .row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto;gap:14px}
+.hero .contact{display:grid;gap:3px;font-size:9.2pt}
+.hero .contact div{display:flex;align-items:center;gap:9px}
+.hero .contact svg{width:13px;height:13px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.6}
+.hero .qr{background:var(--cream);border-radius:8px;padding:6px 6px 3px;text-align:center}
+.hero .qr img{width:.86in;height:.86in;display:block}
+.hero .qr span{display:block;font-size:5.8pt;letter-spacing:.2em;color:var(--wine);margin-top:2px;text-transform:uppercase}
+.stats{flex:none;display:grid;grid-template-columns:repeat(4,1fr);background:var(--blush)}
+.stats div{padding:9px 6px 8px;text-align:center;border-right:1px solid rgba(110,43,51,.15)}
+.stats div:last-child{border:0}
+.stats b{display:block;font-family:'Cormorant Garamond';font-size:17pt;line-height:1;color:var(--wine);font-weight:600}
+.stats span{font-size:7.3pt;letter-spacing:.14em;text-transform:uppercase;color:#6d5853}
+.body{display:grid;grid-template-columns:1fr 2.35in;gap:.32in;padding:.2in .45in .18in .45in;flex:1}
+h2{font-size:14pt;color:var(--wine);margin:8px 0 3px;display:flex;align-items:center;gap:9px;font-weight:600}
+h2:first-child{margin-top:0}
+h2::after{content:"";flex:1;height:1px;background:var(--blush)}
+.summary{font-size:9.5pt;line-height:1.45}
+.summary b{font-weight:500;color:var(--cocoa)}
+.job{margin-top:7px}
+.job .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.job h3{font-size:12.8pt;font-weight:600;color:var(--cocoa)}
+.job .when{font-size:8.4pt;color:#7a6560;white-space:nowrap}
+.job .t{font-style:italic;color:var(--wine);font-size:9pt;margin-bottom:1px}
+.job li{font-size:9.1pt;line-height:1.38}
+aside.rail{border-left:1px solid var(--blush);padding-left:.24in}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{font-size:8.2pt;border:1px solid var(--rose);border-radius:20px;padding:1px 8px;color:var(--cocoa)}
+.chip.star{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.rail p{font-size:9pt;line-height:1.45;margin-bottom:5px}
+.rail p b{font-weight:500;color:var(--cocoa)}
+.rv{background:var(--cream);border-radius:9px;padding:7px 10px;margin-top:6px;font-family:'Cormorant Garamond';font-style:italic;font-size:10.8pt;line-height:1.25;color:var(--cocoa)}
+.rv b{display:block;color:var(--gold);font-style:normal;letter-spacing:.15em;font-size:7.5pt}
+.foot{flex:none;background:var(--cocoa);color:var(--gold);text-align:center;font-family:'Cormorant Garamond';font-style:italic;font-size:11pt;padding:6px 0}

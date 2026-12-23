@@ -102,3 +102,4 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#8b7570;letter-spaci
   .strip{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+.contact .reach{margin-top:14px;font-size:15px;opacity:.85}.contact .reach a{color:inherit;text-decoration:underline;text-underline-offset:3px}footer a{color:inherit}

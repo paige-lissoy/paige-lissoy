@@ -36,3 +36,10 @@ I built a job-and-brand kit for Paige Lissoy, a licensed holistic esthetician in
 
 ## Suggested next prompt
 "Paige confirmed [end date / Instagram handle / headshot]. Update the resumes and site in rileycohen5/paige-lissoy (sources in `source/docs`), rebuild the PDFs, and push."
+
+## Update (same day, later)
+- Riley gave Paige's Instagram (@ppaigelissoyy). I saved 45 photos from her work account @paige.houseoftouch to `C:\Dev\Paige Lissoy\instagram\pro\`. Post 42, a professional headshot, is now the resume photo and the site's About portrait (`img/paige-headshot.jpg`).
+- The resumes were redesigned: a photo header band, a contact block with Instagram, the website link and a QR code, a stats strip, and a two-column body. They're built by `source/docs/build_resumes.py` from `hero.part` + `resume.css`.
+- Instagram was added to the site contact section and footer, the business card and the cover letters. The phone number was added to the site contact section.
+- The local working folder is now `C:\Dev\Paige Lissoy\`: the website clone, research/jobs.md, messages/ and instagram/.
+- Open: moving the repo to Paige's own GitHub account (transfer, then add rileycohen5 as collaborator).
