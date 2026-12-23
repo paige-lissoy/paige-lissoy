@@ -43,3 +43,10 @@ I built a job-and-brand kit for Paige Lissoy, a licensed holistic esthetician in
 - Instagram was added to the site contact section and footer, the business card and the cover letters. The phone number was added to the site contact section.
 - The local working folder is now `C:\Dev\Paige Lissoy\`: the website clone, research/jobs.md, messages/ and instagram/.
 - Open: moving the repo to Paige's own GitHub account (transfer, then add rileycohen5 as collaborator).
+- Commit `bfa745e`: headshot resume redesign; Instagram added to the site, card and letters. Checked live on Pages: headshot 200, Instagram link present.
+- The message to Paige is drafted at `C:\Dev\Paige Lissoy\messages\text-to-paige.md` (not sent). Riley still has to share the plan page from claude.ai; it sits in the Insellerate org, so external sharing may be restricted.
+- Flagged to Riley: @ppaigelissoyy is a personal feed (social photos) and now appears on the resumes. Suggest a separate work account; swapping the handle is a one-line change in `source/docs/hero.part`, the card and the letters.
+- Not done: no photos were saved from her personal account (Chrome blocked the second download).
+
+## Suggested next prompt (updated)
+"Paige sent her GitHub username [x]. Transfer rileycohen5/paige-lissoy to her, update every link to the site (resumes, card QR, plan page, README in C:\Dev\Paige Lissoy), rebuild the PDFs and push."
