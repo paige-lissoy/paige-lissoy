@@ -1,7 +1,7 @@
 # Paige Lissoy · Holistic Esthetician
 
 Static website for Paige Lissoy, licensed holistic esthetician in Tempe, Arizona.
-Hosted on GitHub Pages: https://rileycohen5.github.io/paige-lissoy/
+Hosted on GitHub Pages: https://paige-lissoy.github.io/paige-lissoy/
 
 - `index.html`, `styles.css`, `script.js`: the site (no build step)
 - `media/`: web loops and reels shown on the site
