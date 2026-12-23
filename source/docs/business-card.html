@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Paige Lissoy — Business Card (print)</title>
+<link rel="stylesheet" href="doc.css">
+<style>
+/* US business card 3.5 x 2 in, with 0.125 in bleed on every side for the printer */
+@page{size:3.75in 2.25in;margin:0}
+.card{width:3.75in;height:2.25in;position:relative;overflow:hidden;page-break-after:always}
+.safe{position:absolute;inset:.25in}
+.front{background:radial-gradient(ellipse at 30% 40%,#4a2529 0%,var(--cocoa) 70%);color:var(--cream)}
+.front .safe{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.mono{width:.46in;height:.46in;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:'Cormorant Garamond';font-style:italic;color:var(--gold);font-size:12pt;margin-bottom:.1in}
+.front h1{font-size:23pt;font-weight:400;color:var(--cream);line-height:1}
+.front .caps{color:var(--rose);margin-top:5px;font-size:6.2pt;letter-spacing:.34em}
+.front .tag{font-family:'Cormorant Garamond';font-style:italic;color:var(--blush);font-size:10.5pt;margin-top:.1in}
+.back{background:var(--cream);color:var(--cocoa)}
+.back .safe{display:grid;grid-template-columns:1fr .8in;gap:.16in;align-items:center}
+.back h2{font-size:15pt;font-weight:500;line-height:1}
+.back .role{font-size:5.8pt;letter-spacing:.3em;text-transform:uppercase;color:var(--wine);margin:3px 0 .1in}
+.back p{font-size:7.4pt;line-height:1.6}
+.back .qr{text-align:center}
+.back .qr img{width:.8in;height:.8in}
+.back .qr span{display:block;font-size:5.4pt;letter-spacing:.2em;text-transform:uppercase;color:var(--wine);margin-top:3px}
+.back .line{position:absolute;left:0;right:0;bottom:0;height:.1in;background:var(--wine)}
+</style></head><body>
+<div class="card front"><div class="safe">
+  <div class="mono">PL</div>
+  <h1>Paige Lissoy</h1>
+  <div class="caps">Holistic Esthetician</div>
+  <div class="tag">more than skin.</div>
+</div></div>
+<div class="card back"><div class="safe">
+  <div>
+    <h2>Paige Lissoy</h2>
+    <div class="role">Licensed Esthetician</div>
+    <p>paigelissoy@gmail.com<br>949-244-7863<br>Tempe, Arizona</p>
+  </div>
+  <div class="qr"><img src="qr.svg" alt="QR code to Paige's website"><span>see my work</span></div>
+</div><div class="line"></div></div>
+</body></html>
